@@ -686,8 +686,17 @@
     "severity": "off"
   },
   "@typescript-eslint/consistent-return": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "options": [
+      {
+        "treatUndefinedAsUnspecified": false
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/consistent-type-assertions": {
     "enabled": false,
@@ -718,8 +727,12 @@
     ]
   },
   "@typescript-eslint/default-param-last": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/dot-notation": {
     "enabled": false,
@@ -1098,8 +1111,12 @@
     ]
   },
   "@typescript-eslint/no-unnecessary-parameter-property-assignment": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/no-unnecessary-qualifier": {
     "enabled": true,
@@ -1253,8 +1270,12 @@
     ]
   },
   "@typescript-eslint/no-unused-private-class-members": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/no-unused-vars": {
     "enabled": true,
@@ -1354,8 +1375,12 @@
     "severity": "off"
   },
   "@typescript-eslint/prefer-enum-initializers": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/prefer-find": {
     "enabled": true,
@@ -1812,7 +1837,16 @@
   },
   "consistent-return": {
     "enabled": false,
-    "severity": "off"
+    "severity": "off",
+    "options": [
+      {
+        "treatUndefinedAsUnspecified": false
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "consistent-this": {
     "enabled": false,
@@ -1974,7 +2008,11 @@
   },
   "default-param-last": {
     "enabled": false,
-    "severity": "off"
+    "severity": "off",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "dot-location": {
     "enabled": false,
@@ -5337,9 +5375,16 @@
     "severity": "error",
     "files": [
       "js",
-      "ts",
-      "vue",
-      "spec.ts"
+      "vue"
+    ],
+    "exceptions": [
+      {
+        "files": [
+          "ts",
+          "spec.ts"
+        ],
+        "severity": "off"
+      }
     ]
   },
   "no-unused-vars": {
