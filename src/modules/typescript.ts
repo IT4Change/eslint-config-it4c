@@ -16,7 +16,12 @@ const config: Linter.Config[] = [
       },
     },
   },
-  ...(tseslintConfigs.strictTypeChecked as Linter.Config[]).map((cfg) => ({
+  ...(
+    [
+      ...tseslintConfigs.strictTypeChecked,
+      ...tseslintConfigs.stylisticTypeChecked,
+    ] as Linter.Config[]
+  ).map((cfg) => ({
     ...cfg,
     files: ['**/*.ts', '**/*.tsx', '**/*.mts', '**/*.cts'],
   })),
@@ -24,6 +29,8 @@ const config: Linter.Config[] = [
     files: ['**/*.ts', '**/*.tsx', '**/*.mts', '**/*.cts'],
     rules: {
       '@typescript-eslint/no-deprecated': 'off', // duplicate of import-x/no-deprecated
+      // Empty functions are mostly deliberate no-ops (mocks, callbacks, empty migrations)
+      '@typescript-eslint/no-empty-function': 'off',
       // Mixing `return value` and a bare `return`/fall-through hides an implicit `undefined`
       '@typescript-eslint/consistent-return': 'error',
       '@typescript-eslint/consistent-type-definitions': 'error',
