@@ -9074,6 +9074,14 @@
     "enabled": false,
     "severity": "off"
   },
+  "yml/max-len": {
+    "enabled": false,
+    "severity": "off"
+  },
+  "yml/no-boolean-key": {
+    "enabled": false,
+    "severity": "off"
+  },
   "yml/no-empty-document": {
     "enabled": true,
     "severity": "error",
