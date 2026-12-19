@@ -15,10 +15,16 @@ export const prettierDisabledVueRules: Linter.RulesRecord = Object.fromEntries(
   Object.entries(configPrettier.rules).filter(([name]) => name.startsWith('vue/')),
 )
 
-// Opt-in rules on top of Vue's recommended sets. Content outside the top-level SFC blocks
-// is silently dropped by the SFC compiler, so it is almost always a mistake.
+// Opt-in rules on top of Vue's recommended sets, valid for Vue 2.7 and Vue 3
 export const extraVueRules: Linter.RulesRecord = {
+  // Content outside the top-level SFC blocks is silently dropped by the SFC compiler
   'vue/no-content-outside-block': 'error',
+  // Repeated class names in a static `class` attribute are leftovers from copy and paste
+  'vue/no-duplicate-class-names': 'error',
+  // `defineProps` & co. are compiler macros; importing them from 'vue' is wrong
+  'vue/no-import-compiler-macros': 'error',
+  // A `<script setup>` binding named like a prop hides the prop in the template
+  'vue/no-props-shadow': 'error',
 }
 
 const isTypescriptEslintConfig = (name: string | undefined): boolean =>
