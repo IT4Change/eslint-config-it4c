@@ -3828,6 +3828,10 @@
       "spec.ts"
     ]
   },
+  "n/require-child-process-timeout": {
+    "enabled": false,
+    "severity": "off"
+  },
   "n/shebang": {
     "enabled": true,
     "severity": "error",
