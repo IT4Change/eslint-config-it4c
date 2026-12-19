@@ -636,12 +636,20 @@
     "severity": "off"
   },
   "@typescript-eslint/adjacent-overload-signatures": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/array-type": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/await-thenable": {
     "enabled": true,
@@ -666,24 +674,40 @@
     ]
   },
   "@typescript-eslint/ban-tslint-comment": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/class-literal-property-style": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/class-methods-use-this": {
     "enabled": false,
     "severity": "off"
   },
   "@typescript-eslint/consistent-generic-constructors": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/consistent-indexed-object-style": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/consistent-return": {
     "enabled": true,
@@ -699,8 +723,12 @@
     ]
   },
   "@typescript-eslint/consistent-type-assertions": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/consistent-type-definitions": {
     "enabled": true,
@@ -735,8 +763,21 @@
     ]
   },
   "@typescript-eslint/dot-notation": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "options": [
+      {
+        "allowIndexSignaturePropertyAccess": false,
+        "allowKeywords": true,
+        "allowPattern": "",
+        "allowPrivateClassPropertyAccess": false,
+        "allowProtectedClassPropertyAccess": false
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/explicit-function-return-type": {
     "enabled": false,
@@ -804,8 +845,12 @@
     ]
   },
   "@typescript-eslint/no-confusing-non-null-assertion": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/no-confusing-void-expression": {
     "enabled": true,
@@ -855,7 +900,16 @@
   },
   "@typescript-eslint/no-empty-function": {
     "enabled": false,
-    "severity": "off"
+    "severity": "off",
+    "options": [
+      {
+        "allow": []
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/no-empty-interface": {
     "enabled": false,
@@ -935,8 +989,12 @@
     ]
   },
   "@typescript-eslint/no-inferrable-types": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/no-invalid-this": {
     "enabled": false,
@@ -1346,8 +1404,12 @@
     ]
   },
   "@typescript-eslint/non-nullable-type-assertion-style": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/only-throw-error": {
     "enabled": true,
@@ -1399,8 +1461,12 @@
     ]
   },
   "@typescript-eslint/prefer-function-type": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "@typescript-eslint/prefer-includes": {
     "enabled": true,
@@ -2026,7 +2092,17 @@
   },
   "dot-notation": {
     "enabled": false,
-    "severity": "off"
+    "severity": "off",
+    "options": [
+      {
+        "allowKeywords": true,
+        "allowPattern": ""
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "eol-last": {
     "enabled": false,
@@ -4262,7 +4338,16 @@
   },
   "no-empty-function": {
     "enabled": false,
-    "severity": "off"
+    "severity": "off",
+    "options": [
+      {
+        "allow": []
+      }
+    ],
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
   },
   "no-empty-pattern": {
     "enabled": true,
