@@ -9079,8 +9079,11 @@
     "severity": "off"
   },
   "yml/no-boolean-key": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "yml"
+    ]
   },
   "yml/no-empty-document": {
     "enabled": true,
