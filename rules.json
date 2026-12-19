@@ -7916,8 +7916,13 @@
     ]
   },
   "vue/no-duplicate-class-names": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "vue",
+      "spec.ts"
+    ]
   },
   "vue/no-empty-component-block": {
     "enabled": false,
@@ -7960,8 +7965,13 @@
     "severity": "off"
   },
   "vue/no-import-compiler-macros": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "vue",
+      "spec.ts"
+    ]
   },
   "vue/no-irregular-whitespace": {
     "enabled": false,
@@ -8056,8 +8066,13 @@
     "severity": "off"
   },
   "vue/no-props-shadow": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "vue",
+      "spec.ts"
+    ]
   },
   "vue/no-ref-as-operand": {
     "enabled": true,
@@ -8170,8 +8185,13 @@
     "severity": "off"
   },
   "vue/no-shadow-native-events": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "vue",
+      "spec.ts"
+    ]
   },
   "vue/no-shared-component-data": {
     "enabled": true,
@@ -8503,8 +8523,13 @@
     "severity": "off"
   },
   "vue/prefer-v-model": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "vue",
+      "spec.ts"
+    ]
   },
   "vue/prop-name-casing": {
     "enabled": true,
@@ -9124,8 +9149,11 @@
     "severity": "off"
   },
   "yml/no-boolean-key": {
-    "enabled": false,
-    "severity": "off"
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "yml"
+    ]
   },
   "yml/no-empty-document": {
     "enabled": true,
