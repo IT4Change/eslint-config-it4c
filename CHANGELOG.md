@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.16.0](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.15.0...eslint-config-it4c-v0.16.0) (2026-12-19)
+
+
+### Features
+
+* **eslint:** enable additional typescript-eslint correctness rules ([#160](https://github.com/IT4Change/eslint-config-it4c/issues/160)) ([2dc9158](https://github.com/IT4Change/eslint-config-it4c/commit/2dc91585fe7292dfc9f8751cbb542a480c2eb802))
+* **eslint:** enable typescript-eslint stylistic-type-checked set ([#161](https://github.com/IT4Change/eslint-config-it4c/issues/161)) ([5e93e67](https://github.com/IT4Change/eslint-config-it4c/commit/5e93e67ddc6fc8ef8512b4c793c9e9c2c82e6350))
+* **eslint:** enable vue rules added by recent plugin updates ([#159](https://github.com/IT4Change/eslint-config-it4c/issues/159)) ([91c67a9](https://github.com/IT4Change/eslint-config-it4c/commit/91c67a98e02f21599cdf8d75e87f6453ca2b0860))
+* **eslint:** enable yml/no-boolean-key ([#158](https://github.com/IT4Change/eslint-config-it4c/issues/158)) ([1808233](https://github.com/IT4Change/eslint-config-it4c/commit/1808233725f3bfa39712082066649ccee6772064))
+
+
+### Build System & Dependencies
+
+* **deps:** bump @vitest/eslint-plugin from 1.6.27 to 1.6.28 ([#156](https://github.com/IT4Change/eslint-config-it4c/issues/156)) ([dffb38c](https://github.com/IT4Change/eslint-config-it4c/commit/dffb38c876f823e0d998c1af8a91dcd858ddb499))
+* **deps:** bump eslint-plugin-jest from 29.17.0 to 29.17.1 ([#154](https://github.com/IT4Change/eslint-config-it4c/issues/154)) ([cacae3f](https://github.com/IT4Change/eslint-config-it4c/commit/cacae3f9ea497665aee03328f20b37101afa3d80))
+* **eslint:** bump eslint-plugin-n from 18.5.0 to 18.6.0 ([#155](https://github.com/IT4Change/eslint-config-it4c/issues/155)) ([dd320d8](https://github.com/IT4Change/eslint-config-it4c/commit/dd320d858b9141e933e82bd6444652204bee5a38))
+* **eslint:** bump eslint-plugin-yml from 3.6.0 to 3.10.1 ([#153](https://github.com/IT4Change/eslint-config-it4c/issues/153)) ([d2afe14](https://github.com/IT4Change/eslint-config-it4c/commit/d2afe14214cb3418fdef51085da55f5f117cd32f))
+
 ## [0.15.0](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.14.1...eslint-config-it4c-v0.15.0) (2026-11-22)
 
 
