@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.1](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.16.0...eslint-config-it4c-v0.16.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **eslint:** turn off non-nullable-type-assertion-style ([#162](https://github.com/IT4Change/eslint-config-it4c/issues/162)) ([a770cda](https://github.com/IT4Change/eslint-config-it4c/commit/a770cdad11daa9885a94d13971af1d964620a95d))
+
 ## [0.16.0](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.15.0...eslint-config-it4c-v0.16.0) (2026-12-19)
 
 
