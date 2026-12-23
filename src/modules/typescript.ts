@@ -52,6 +52,10 @@ const config: Linter.Config[] = [
       // Unlike the core rule, also covers members declared with TypeScript's `private`
       '@typescript-eslint/no-unused-private-class-members': 'error',
       '@typescript-eslint/no-use-before-define': 'error',
+      // Comes with stylisticTypeChecked and contradicts no-non-null-assertion from strictTypeChecked:
+      // it rewrites `x as T` into `x!`, which that rule forbids, so code can satisfy only one.
+      // no-non-null-assertion is the one that keeps the null check visible.
+      '@typescript-eslint/non-nullable-type-assertion-style': 'off',
       '@typescript-eslint/no-useless-empty-export': 'error',
       // Implicit enum values shift when members are reordered, breaking persisted values
       '@typescript-eslint/prefer-enum-initializers': 'error',
