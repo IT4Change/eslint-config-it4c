@@ -1404,8 +1404,8 @@
     ]
   },
   "@typescript-eslint/non-nullable-type-assertion-style": {
-    "enabled": true,
-    "severity": "error",
+    "enabled": false,
+    "severity": "off",
     "files": [
       "ts",
       "spec.ts"
