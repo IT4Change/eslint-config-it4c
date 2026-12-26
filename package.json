@@ -78,7 +78,7 @@
     "eslint-plugin-vue": "^10.12.1",
     "eslint-plugin-yml": "^3.10.1",
     "globals": "^17.14.0",
-    "typescript-eslint": "^8.69.0"
+    "typescript-eslint": "^8.77.0"
   },
   "devDependencies": {
     "@size-limit/file": "^14.3.0",
