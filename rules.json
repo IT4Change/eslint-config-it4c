@@ -972,6 +972,14 @@
       "spec.ts"
     ]
   },
+  "@typescript-eslint/no-generated-empty-object-type": {
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
+  },
   "@typescript-eslint/no-implied-eval": {
     "enabled": true,
     "severity": "error",
@@ -1257,12 +1265,28 @@
       "spec.ts"
     ]
   },
+  "@typescript-eslint/no-unsafe-class-instance-assignment": {
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
+  },
   "@typescript-eslint/no-unsafe-declaration-merging": {
     "enabled": true,
     "severity": "error",
     "files": [
       "ts",
       "vue",
+      "spec.ts"
+    ]
+  },
+  "@typescript-eslint/no-unsafe-enum-assignment": {
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
       "spec.ts"
     ]
   },
@@ -1291,6 +1315,10 @@
       "spec.ts"
     ]
   },
+  "@typescript-eslint/no-unsafe-operand": {
+    "enabled": false,
+    "severity": "off"
+  },
   "@typescript-eslint/no-unsafe-return": {
     "enabled": true,
     "severity": "error",
@@ -1304,6 +1332,14 @@
     "severity": "off"
   },
   "@typescript-eslint/no-unsafe-unary-minus": {
+    "enabled": true,
+    "severity": "error",
+    "files": [
+      "ts",
+      "spec.ts"
+    ]
+  },
+  "@typescript-eslint/no-unused-destructure-type-properties": {
     "enabled": true,
     "severity": "error",
     "files": [
