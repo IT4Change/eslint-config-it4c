@@ -83,6 +83,7 @@
   "devDependencies": {
     "@size-limit/file": "^14.3.0",
     "@types/eslint-plugin-promise": "^7.3.0",
+    "@types/node": "^24.19.5",
     "eslint": "^10.17.0",
     "size-limit": "^14.2.0",
     "tsx": "^4.23.15",
