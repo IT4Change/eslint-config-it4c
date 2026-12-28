@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.17.0](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.16.1...eslint-config-it4c-v0.17.0) (2026-12-28)
+
+
+### Features
+
+* **eslint:** bump typescript-eslint to 8.77.0 and enable its new strict rules ([#165](https://github.com/IT4Change/eslint-config-it4c/issues/165)) ([98cb75a](https://github.com/IT4Change/eslint-config-it4c/commit/98cb75ac38522858f68d3f91d922a3f1f74b2d0e))
+
+
+### Build System & Dependencies
+
+* **deps-dev:** bump eslint from 10.12.0 to 10.17.0 ([#164](https://github.com/IT4Change/eslint-config-it4c/issues/164)) ([0d30388](https://github.com/IT4Change/eslint-config-it4c/commit/0d30388ab7f270d0a2dd7125dc8699a316b0e9bc))
+* **deps:** bump @graphql-eslint/eslint-plugin from 4.4.2 to 5.0.0 ([#166](https://github.com/IT4Change/eslint-config-it4c/issues/166)) ([19ceb67](https://github.com/IT4Change/eslint-config-it4c/commit/19ceb67b83a614864fdd4456fe91da002235dfbf))
+* **other:** bump eslint-plugin-vue from 10.12.1 to 10.14.0 ([#167](https://github.com/IT4Change/eslint-config-it4c/issues/167)) ([46a87a5](https://github.com/IT4Change/eslint-config-it4c/commit/46a87a5b65f32b979c9855a9eac42bebb14d2586))
+* **other:** declare @types/node as a dev dependency ([#170](https://github.com/IT4Change/eslint-config-it4c/issues/170)) ([74fe52c](https://github.com/IT4Change/eslint-config-it4c/commit/74fe52cf787843ccb3072ed908787c1ef66ee706))
+
 ## [0.16.1](https://github.com/IT4Change/eslint-config-it4c/compare/eslint-config-it4c-v0.16.0...eslint-config-it4c-v0.16.1) (2026-12-23)
 
 
