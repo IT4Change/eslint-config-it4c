@@ -7861,6 +7861,10 @@
       "spec.ts"
     ]
   },
+  "vue/no-deprecated-html-elements": {
+    "enabled": false,
+    "severity": "off"
+  },
   "vue/no-deprecated-inline-template": {
     "enabled": true,
     "severity": "error",
@@ -7968,6 +7972,10 @@
       "vue",
       "spec.ts"
     ]
+  },
+  "vue/no-dollar-el": {
+    "enabled": false,
+    "severity": "off"
   },
   "vue/no-dupe-keys": {
     "enabled": true,
